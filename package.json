@@ -1,0 +1,16 @@
+{
+  "name": "astro-lomen",
+  "version": "0.1.0",
+  "description": "Add Lomen Analytics, cookie-free web analytics with a built-in AI chat, to your Astro or Starlight site.",
+  "type": "module",
+  "exports": { ".": { "types": "./index.d.ts", "default": "./index.js" } },
+  "types": "./index.d.ts",
+  "files": ["index.js", "index.d.ts"],
+  "keywords": ["astro-integration", "withastro", "analytics", "web-analytics", "privacy", "cookieless", "starlight", "lomen"],
+  "homepage": "https://lomenanalytics.com/?utm_source=astro&utm_medium=referral&utm_campaign=launch-directories",
+  "repository": { "type": "git", "url": "git+https://github.com/MrBananKaka123/astro-lomen.git" },
+  "bugs": "https://github.com/MrBananKaka123/astro-lomen/issues",
+  "author": "Lomen Analytics",
+  "license": "MIT",
+  "peerDependencies": { "astro": ">=4" }
+}
