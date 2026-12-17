@@ -5,10 +5,8 @@ Adds [Lomen Analytics](https://lomenanalytics.com/?utm_source=astro&utm_medium=r
 ## Install
 
 ```bash
-npm install github:MrBananKaka123/astro-lomen
+npm install astro-lomen
 ```
-
-It isn't on npm yet, so the command installs it from this repository.
 
 ```js
 // astro.config.mjs
